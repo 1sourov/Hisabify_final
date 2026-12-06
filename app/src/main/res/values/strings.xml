@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hisabify</string>
+    <string name="app_subtitle">কীটনাশক দোকান ব্যবস্থাপক</string>
+    <string name="admin_app_name">HisabKhata Admin</string>
+</resources>

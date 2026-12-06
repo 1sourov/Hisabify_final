@@ -1,0 +1,757 @@
+{
+  "catalog_version": 20261203,
+  "source_name": "Department of Agricultural Extension (DAE), Bangladesh",
+  "primary_url": "https://prism.dae.gov.bd/pesticide-list",
+  "secondary_url": "https://ppw.krishi.gov.bd/",
+  "companies": [
+    {
+      "id": "dae_co_syngenta",
+      "company_name": "Syngenta Bangladesh Limited",
+      "company_name_bn": "সিনজেনটা বাংলাদেশ লিমিটেড",
+      "normalized_name": "syngenta bangladesh limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_syn_amistar_top","product_name":"Amistar Top 325SC","product_name_bn":"অ্যামিস্টার টপ ৩২৫এসসি","registration_number":"AP-2312","generic_name":"Azoxystrobin 20% + Difenoconazole 12.5%","formulation":"SC","strength":"325 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, আলু, টমেটো, মরিচ, আম, পেঁয়াজ","recommended_pests":"খোলপোড়া, নাবি ধ্বসা, অ্যানথ্রাকনোজ, পার্পল ব্লচ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_filia","product_name":"Filia 525SE","product_name_bn":"ফিলিয়া ৫২৫এসই","registration_number":"AP-2313","generic_name":"Tricyclazole 40% + Propiconazole 12.5%","formulation":"SE","strength":"525 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান","recommended_pests":"ব্লাস্ট, খোলপোড়া, বাদামী দাগ","dosage":"১.৫ মি.লি./লিটার পানি (৪০০ মি.লি./একর)","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_voliam_flexi","product_name":"Voliam Flexi 300 SC","product_name_bn":"ভলিয়াম ফ্লেক্সি ৩০০এসসি","registration_number":"AP-1620","generic_name":"Thiamethoxam 20% + Chlorantraniliprole 10%","formulation":"SC","strength":"300 g/L","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, ভুট্টা, শিম","recommended_pests":"মাজরা পোকা, ফল ছিদ্রকারী পোকা, জাব পোকা, ফল আর্মিওয়ার্ম","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_virtako","product_name":"Virtako 40 WG","product_name_bn":"ভিরতাকো ৪০ ডব্লিউজি","registration_number":"AP-1618","generic_name":"Thiamethoxam 20% + Chlorantraniliprole 20%","formulation":"WG","strength":"40%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, টমেটো","recommended_pests":"মাজরা পোকা, পাতা মোড়ানো পোকা, ডগা ও ফল ছিদ্রকারী","dosage":"১৫ গ্রাম/বিঘা (১.৫ গ্রাম/১০ লিটার পানি)","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_syn_vertimec","product_name":"Vertimec 1.8 EC","product_name_bn":"ভার্টিমেক ১.৮ ইসি","registration_number":"AP-890","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা, পাট, চা, ফুল","recommended_pests":"লাল মাকড়, হলুদ মাকড়, থ্রিপস, লিফ মাইনার","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_atresia","product_name":"Atresia 10 DC","product_name_bn":"অ্যাট্রেসিয়া ১০ ডিসি","registration_number":"AP-7866","generic_name":"Isocycloseram","formulation":"DC","strength":"100 g/L","pesticide_category":"Insecticide","recommended_crops":"বাঁধাকপি, বেগুন, মরিচ, টমেটো","recommended_pests":"লেপিডোপ্টেরা কীড়া, থ্রিপস, মাকড়","dosage":"১ মি.লি./লিটার পানি","pack_size":"50 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_pegasus","product_name":"Pegasus 50 SC","product_name_bn":"পেগাসাস ৫০ এসসি","registration_number":"AP-4479","generic_name":"Diafenthiuron","formulation":"SC","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, মরিচ, তুলা, বাঁধাকপি","recommended_pests":"সাদা মাছি, জাব পোকা, থ্রিপস, মাকড়","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_thiovit","product_name":"Thiovit 80WG","product_name_bn":"থিওভিট ৮০ ডব্লিউজি","registration_number":"AP-552","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"পাট, চা, শসা, কুমড়া, আম","recommended_pests":"পাউডারি মিলডিউ, হলুদ ও লাল মাকড়","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_syn_rifit","product_name":"Rifit 500EC","product_name_bn":"রিফিট ৫০০ ইসি","registration_number":"AP-408","generic_name":"Pretilachlor","formulation":"EC","strength":"500 g/L","pesticide_category":"Herbicide","recommended_crops":"বোরো ও আমন ধান","recommended_pests":"শ্যামা, চেচড়া, মুথা ও চওড়া পাতার আগাছা","dosage":"৪০০ মি.লি./একর (চারা রোপণের ৩-৫ দিন পর)","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_ridomil_gold","product_name":"Ridomil Gold MZ 68 WG","product_name_bn":"রিডোমিল গোল্ড এমজেড ৬৮ ডব্লিউজি","registration_number":"AP-1075","generic_name":"Metalaxyl-M 4% + Mancozeb 64%","formulation":"WG","strength":"68%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা, তামাক","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ, ফল পচা","dosage":"২ গ্রাম/লিটার পানি","pack_size":"250 g","unit":"packet"},
+        {"id":"dae_pr_syn_laser","product_name":"Laser 10 WP","product_name_bn":"লেজার ১০ ডব্লিউপি","registration_number":"AP-1619","generic_name":"Pyrazosulfuron-Ethyl","formulation":"WP","strength":"10%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"বার্ষিক ও বহুবর্ষজীবী আগাছা","dosage":"৬০ গ্রাম/একর","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_syn_score","product_name":"Score 250 EC","product_name_bn":"স্কোর ২৫০ ইসি","registration_number":"AP-384","generic_name":"Difenoconazole","formulation":"EC","strength":"250 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, আলু, আম, টমেটো, মরিচ","recommended_pests":"পাতার দাগ, আগাম ধ্বসা, খোলপোড়া, অ্যানথ্রাকনোজ","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_karate","product_name":"Karate 2.5EC","product_name_bn":"ক্যারাটে ২.৫ ইসি","registration_number":"AP-263","generic_name":"Lambda-Cyhalothrin","formulation":"EC","strength":"2.5%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি, ডাল, সরিষা","recommended_pests":"জাব পোকা, মাজরা, লেদা পোকা, ফল ছিদ্রকারী","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_actara","product_name":"Actara 25WG","product_name_bn":"অ্যাকটারা ২৫ ডব্লিউজি","registration_number":"","generic_name":"Thiamethoxam","formulation":"WG","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, শাকসবজি, চা","recommended_pests":"বাদামী গাছ ফড়িং, জাব পোকা, সাদা মাছি, হপার","dosage":"০.২৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_syn_tilt","product_name":"Tilt 250EC","product_name_bn":"টিল্ট ২৫০ ইসি","registration_number":"","generic_name":"Propiconazole","formulation":"EC","strength":"250 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, গম, চা, কলা","recommended_pests":"খোলপোড়া, পাতার মরিচা, দাগ রোগ","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_proclaim","product_name":"Proclaim 05SG","product_name_bn":"প্রোক্লেইম ০৫ এসজি","registration_number":"","generic_name":"Emamectin Benzoate","formulation":"SG","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"বাঁধাকপি, বেগুন, ভুট্টা, টমেটো","recommended_pests":"লেদা পোকা, ফল ও ডগা ছিদ্রকারী, ফল আর্মিওয়ার্ম","dosage":"১ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_syn_shobicron","product_name":"Shobicron 425 EC","product_name_bn":"সবিক্রন ৪২৫ ইসি","registration_number":"","generic_name":"Profenofos + Cypermethrin","formulation":"EC","strength":"425 g/L","pesticide_category":"Insecticide","recommended_crops":"বেগুন, তুলা, ঢেঁড়স, শিম","recommended_pests":"ডগা ও ফল ছিদ্রকারী, বোলওয়ার্ম, জাব পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_plenum","product_name":"Plenum 50WG","product_name_bn":"প্লেনাম ৫০ ডব্লিউজি","registration_number":"","generic_name":"Pymetrozine","formulation":"WG","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"বাদামী গাছ ফড়িং (কারেন্ট পোকা), সবুজ পাতা ফড়িং","dosage":"০.৫-১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_syn_revus","product_name":"Revus 250SC","product_name_bn":"রেভাস ২৫০ এসসি","registration_number":"","generic_name":"Mandipropamid","formulation":"SC","strength":"250 g/L","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ","dosage":"০.৮ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_cruiser","product_name":"Cruiser 70WS","product_name_bn":"ক্রুজার ৭০ ডব্লিউএস","registration_number":"","generic_name":"Thiamethoxam","formulation":"WS","strength":"70%","pesticide_category":"Insecticide","recommended_crops":"ধান, ভুট্টা, গম, আলু","recommended_pests":"বীজ ও চারা আক্রমণকারী মাটি ও শোষক পোকা","dosage":"২-৩ গ্রাম/কেজি বীজ শোধন","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_syn_incipio","product_name":"Incipio 20SC","product_name_bn":"ইনসিপিও ২০ এসসি","registration_number":"","generic_name":"Isocycloseram","formulation":"SC","strength":"200 g/L","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা পোকা, পাতা মোড়ানো পোকা","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_syn_jazz","product_name":"Jazz 80WP","product_name_bn":"জ্যাজ ৮০ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, আম, পেঁয়াজ","recommended_pests":"নাবি ও আগাম ধ্বসা, পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_syn_actellic","product_name":"Actellic 50 EC","product_name_bn":"অ্যাক্টেলিক ৫০ ইসি","registration_number":"PHP-10","generic_name":"Pirimiphos-Methyl","formulation":"EC","strength":"50%","pesticide_category":"Public Health Pesticide","recommended_crops":"গুদামজাত শস্য ও জনস্বাস্থ্য","recommended_pests":"মশা, লার্ভা ও গুদামের পোকা","dosage":"লেবেল নির্দেশনা অনুযায়ী","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_bayer",
+      "company_name": "Bayer CropScience Limited",
+      "company_name_bn": "বায়ার ক্রপসায়েন্স লিমিটেড",
+      "normalized_name": "bayer cropscience limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_bay_nativo","product_name":"Nativo 75 WG","product_name_bn":"ন্যাটিভো ৭৫ ডব্লিউজি","registration_number":"AP-1502","generic_name":"Tebuconazole 50% + Trifloxystrobin 25%","formulation":"WG","strength":"75%","pesticide_category":"Fungicide","recommended_crops":"ধান, গম, আম, পেঁয়াজ, মরিচ, টমেটো","recommended_pests":"ব্লাস্ট, খোলপোড়া, অ্যানথ্রাকনোজ, পার্পল ব্লচ, পাউডারি মিলডিউ","dosage":"০.৫-০.৬ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_bay_antracol","product_name":"Antracol 70 WP","product_name_bn":"অ্যান্ট্রাকল ৭০ ডব্লিউপি","registration_number":"AP-487","generic_name":"Propineb","formulation":"WP","strength":"70.5%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, মরিচ, ধান, পেঁয়াজ","recommended_pests":"নাবি ও আগাম ধ্বসা, পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_bay_admire","product_name":"Admire 20 SL","product_name_bn":"অ্যাডমায়ার ২০ এসএল","registration_number":"AP-486","generic_name":"Imidacloprid","formulation":"SL","strength":"200 g/L","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, আলু, মরিচ, বেগুন, শসা","recommended_pests":"জাব পোকা, বাদামী গাছ ফড়িং, আমের হপার, থ্রিপস","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bay_belt","product_name":"Belt 24 WG","product_name_bn":"বেল্ট ২৪ ডব্লিউজি","registration_number":"AP-1486","generic_name":"Flubendiamide","formulation":"WG","strength":"24%","pesticide_category":"Insecticide","recommended_crops":"ধান, বাঁধাকপি, টমেটো, বেগুন, শিম","recommended_pests":"মাজরা পোকা, ফল ছিদ্রকারী, লেদা পোকা","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_bay_confidor","product_name":"Confidor 70 WG","product_name_bn":"কনফিডর ৭০ ডব্লিউজি","registration_number":"AP-1254","generic_name":"Imidacloprid","formulation":"WG","strength":"70%","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, শাকসবজি, তুলা","recommended_pests":"জাব পোকা, থ্রিপস, সাদা মাছি, গাছ ফড়িং","dosage":"০.২ গ্রাম/লিটার পানি","pack_size":"10 g","unit":"packet"},
+        {"id":"dae_pr_bay_infinito_pro","product_name":"Infinito Pro 72.7 WP","product_name_bn":"ইনফিনিটো প্রো ৭২.৭ ডব্লিউপি","registration_number":"AP-5088","generic_name":"Fluopicolide + Propamocarb","formulation":"WP","strength":"72.7%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_bay_glamore","product_name":"Glamore 80 WG","product_name_bn":"গ্ল্যামার ৮০ ডব্লিউজি","registration_number":"AP-3844","generic_name":"Fipronil","formulation":"WG","strength":"80%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ, পেঁয়াজ, মরিচ","recommended_pests":"মাজরা পোকা, থ্রিপস, উইপোকা","dosage":"০.২ গ্রাম/লিটার পানি","pack_size":"10 g","unit":"packet"},
+        {"id":"dae_pr_bay_becano","product_name":"Becano 50SC","product_name_bn":"বেকানো ৫০ এসসি","registration_number":"AP-3964","generic_name":"Indaziflam","formulation":"SC","strength":"50%","pesticide_category":"Herbicide","recommended_crops":"চা, বাগান ও ফলের বাগান","recommended_pests":"বার্ষিক ও চওড়া পাতার আগাছা","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bay_ronovit","product_name":"Ronovit 80 WG","product_name_bn":"রনোভিট ৮০ ডব্লিউজি","registration_number":"AP-388","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"চা, পাট, কুমড়া, আম","recommended_pests":"লাল মাকড়, হলুদ মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_bay_vayego","product_name":"Vayego 20 SC","product_name_bn":"ভায়েগো ২০ এসসি","registration_number":"","generic_name":"Tetraniliprole","formulation":"SC","strength":"200 g/L","pesticide_category":"Insecticide","recommended_crops":"ধান, ভুট্টা, বাঁধাকপি, টমেটো","recommended_pests":"মাজরা পোকা, পাতা মোড়ানো, ফল আর্মিওয়ার্ম","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bay_laudis","product_name":"Laudis 20WG","product_name_bn":"লডিস ২০ ডব্লিউজি","registration_number":"","generic_name":"Tembotrione","formulation":"WG","strength":"20%","pesticide_category":"Herbicide","recommended_crops":"ভুট্টা","recommended_pests":"ঘাসজাতীয় ও চওড়া পাতার আগাছা","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_bay_sunrice","product_name":"Sunrice 150 WG","product_name_bn":"সানরাইস ১৫০ ডব্লিউজি","registration_number":"","generic_name":"Ethoxysulfuron","formulation":"WG","strength":"15%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"চেচড়া, মুথা ও চওড়া পাতার আগাছা","dosage":"৪০ গ্রাম/একর","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_bay_movento","product_name":"Movento 150 OD","product_name_bn":"মোভেনটো ১৫০ ওডি","registration_number":"","generic_name":"Spirotetramat","formulation":"OD","strength":"150 g/L","pesticide_category":"Insecticide","recommended_crops":"শাকসবজি, মরিচ, বেগুন, আম","recommended_pests":"সাদা মাছি, জাব পোকা, থ্রিপস, মিলিবাগ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bay_calypso","product_name":"Calypso 240 SC","product_name_bn":"ক্যালিপসো ২৪০ এসসি","registration_number":"","generic_name":"Thiacloprid","formulation":"SC","strength":"240 g/L","pesticide_category":"Insecticide","recommended_crops":"চা, মরিচ, টমেটো, আপেল","recommended_pests":"জাব পোকা, থ্রিপস, হেলোপেল্টিস","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_autocropcare",
+      "company_name": "Auto Crop Care Limited",
+      "company_name_bn": "অটো ক্রপ কেয়ার লিমিটেড",
+      "normalized_name": "auto crop care limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_acc_imitaf","product_name":"Imitaf 20 SL","product_name_bn":"ইমিটাফ ২০ এসএল","registration_number":"AP-449","generic_name":"Imidacloprid","formulation":"SL","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, বেগুন, শসা, মরিচ","recommended_pests":"কারেন্ট পোকা, জাব পোকা, হপার, থ্রিপস","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_reeva","product_name":"Reeva 2.5EC","product_name_bn":"রিভা ২.৫ ইসি","registration_number":"AP-520","generic_name":"Lambda-Cyhalothrin","formulation":"EC","strength":"2.5%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, শিম, সরিষা","recommended_pests":"মাজরা, ফল ছিদ্রকারী, লেদা পোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_trooper","product_name":"Trooper 75WP","product_name_bn":"ট্রুপার ৭৫ ডব্লিউপি","registration_number":"AP-985","generic_name":"Tricyclazole","formulation":"WP","strength":"75%","pesticide_category":"Fungicide","recommended_crops":"ধান","recommended_pests":"ধানের ব্লাস্ট রোগ (পাতা, গিঁট ও শীষ ব্লাস্ট)","dosage":"০.৮-১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_acc_sunmectin","product_name":"Sunmectin 1.8 EC","product_name_bn":"সানমেকটিন ১.৮ ইসি","registration_number":"AP-1034","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা, পাট, চা","recommended_pests":"লাল ও হলুদ মাকড়, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_nitro","product_name":"Nitro 505 EC","product_name_bn":"নাইট্রো ৫০৫ ইসি","registration_number":"AP-1138","generic_name":"Chlorpyrifos 50% + Cypermethrin 5%","formulation":"EC","strength":"505 g/L","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, বাঁধাকপি, তুলা","recommended_pests":"মাজরা পোকা, ফল ছিদ্রকারী, কাটুই পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_autostin","product_name":"Autostin 50WDG","product_name_bn":"অটোস্টিন ৫০ ডব্লিউডিজি","registration_number":"AP-4606","generic_name":"Carbendazim","formulation":"WDG","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, কলা, টমেটো, ডাল","recommended_pests":"খোলপোড়া, ঢলে পড়া, অ্যানথ্রাকনোজ, গোড়া পচা","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_acc_armade","product_name":"Armade 35 SC","product_name_bn":"আর্মেড ৩৫ এসসি","registration_number":"AP-6525","generic_name":"Epoxiconazole","formulation":"SC","strength":"35%","pesticide_category":"Fungicide","recommended_crops":"ধান, গম","recommended_pests":"খোলপোড়া, ব্লাস্ট, মরিচা রোগ","dosage":"০.৮ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_success","product_name":"Success 2.5 SC","product_name_bn":"সাকসেস ২.৫ এসসি","registration_number":"AP-1484","generic_name":"Spinosad","formulation":"SC","strength":"2.5%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, শসা, মরিচ, বাঁধাকপি","recommended_pests":"থ্রিপস, ফল ও ডগা ছিদ্রকারী, ফলের মাছি","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"50 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_rovral","product_name":"Rovral 50WP","product_name_bn":"রভরাল ৫০ ডব্লিউপি","registration_number":"AP-143","generic_name":"Iprodione","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"পেঁয়াজ, রসুন, আলু, টমেটো, সরিষা","recommended_pests":"পার্পল ব্লচ, অল্টারনারিয়া ব্লাইট","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_acc_apache","product_name":"Apache 5G","product_name_bn":"অ্যাপাচি ৫জি","registration_number":"AP-4537","generic_name":"Cadusafos","formulation":"GR","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"কলা, বেগুন, আলু, টমেটো","recommended_pests":"শিকড় গিঁট কৃমি (নেমাটোড), মাটির পোকা","dosage":"চারা গোড়ায় নির্দেশিত মাত্রায় প্রয়োগ","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_acc_almera","product_name":"Almera 32.5 SC","product_name_bn":"আলমেরা ৩২.৫ এসসি","registration_number":"AP-6445","generic_name":"Azoxystrobin 20% + Difenoconazole 12.5%","formulation":"SC","strength":"32.5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আলু, মরিচ, টমেটো, আম","recommended_pests":"খোলপোড়া, নাবি ধ্বসা, অ্যানথ্রাকনোজ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_fastmix","product_name":"Fastmix EW","product_name_bn":"ফাস্টমিক্স ইডব্লিউ","registration_number":"AP-845","generic_name":"Butachlor","formulation":"EW","strength":"50%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"ধান ক্ষেতের আগাছা দমন","dosage":"৩-৪ মি.লি./লিটার পানি","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_sulfex","product_name":"Sulfex 80 WP","product_name_bn":"সালফেক্স ৮০ ডব্লিউপি","registration_number":"AP-356","generic_name":"Sulphur","formulation":"WP","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা, কুমড়া","recommended_pests":"হলুদ মাকড়, লাল মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_acc_crown","product_name":"Crown 20 SC","product_name_bn":"ক্রাউন ২০ এসসি","registration_number":"AP-1109","generic_name":"Carbosulfan","formulation":"SC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, পাট","recommended_pests":"মাজরা, কারেন্ট পোকা, জাব পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_indofil","product_name":"Indofil M-45","product_name_bn":"ইন্ডোফিল এম-৪৫","registration_number":"AP-272","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, আম, কলা, পেঁয়াজ","recommended_pests":"নাবি ও আগাম ধ্বসা, ডাউনি মিলডিউ, পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_acc_contaf","product_name":"Contaf 5 EC","product_name_bn":"কনটাফ ৫ ইসি","registration_number":"","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, চা, সবজি","recommended_pests":"খোলপোড়া, পাউডারি মিলডিউ, পাতার দাগ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_acc_tundra","product_name":"Tundra 20 SP","product_name_bn":"তুন্দ্রা ২০ এসপি","registration_number":"","generic_name":"Acetamiprid","formulation":"SP","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, মরিচ, শসা, তুলো","recommended_pests":"জাব পোকা, সাদা মাছি, জ্যাসিড, থ্রিপস","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_aci",
+      "company_name": "ACI Formulations PLC",
+      "company_name_bn": "এসিআই ফর্মুলেশনস পিএলসি",
+      "normalized_name": "aci formulations plc",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_aci_tiddo","product_name":"Tiddo 20 SL","product_name_bn":"টিডো ২০ এসএল","registration_number":"AP-468","generic_name":"Imidacloprid","formulation":"SL","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, শাকসবজি, মরিচ","recommended_pests":"জাব পোকা, বাদামী গাছ ফড়িং, হপার, থ্রিপস","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_fighter_plus","product_name":"Fighter Plus 2.5EC","product_name_bn":"ফাইটার প্লাস ২.৫ ইসি","registration_number":"AP-1522","generic_name":"Lambda-Cyhalothrin","formulation":"EC","strength":"2.5%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, শিম, সরিষা","recommended_pests":"মাজরা, ফল ছিদ্রকারী, লেদা পোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_protect","product_name":"Protect 50 SG","product_name_bn":"প্রোটেক্ট ৫০ এসজি","registration_number":"AP-2246","generic_name":"Emamectin Benzoate","formulation":"SG","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"বাঁধাকপি, বেগুন, ভুট্টা, টমেটো","recommended_pests":"লেদা পোকা, ফল ছিদ্রকারী, আর্মিওয়ার্ম","dosage":"১ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_aci_acmix","product_name":"AC Mix 55 EC","product_name_bn":"এসি মিক্স ৫৫ ইসি","registration_number":"AP-1985","generic_name":"Chlorpyrifos 50% + Cypermethrin 5%","formulation":"EC","strength":"55%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি, পাট","recommended_pests":"মাজরা, পাতা মোড়ানো, ছিদ্রকারী পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_xtrapower","product_name":"Xtra Power 20WP","product_name_bn":"এক্সট্রা পাওয়ার ২০ ডব্লিউপি","registration_number":"AP-3651","generic_name":"Bispyribac Sodium","formulation":"WP","strength":"20%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"শ্যামা, চেচড়া, মুথা ও চওড়া পাতার আগাছা","dosage":"৪০-৬০ গ্রাম/একর","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_aci_blastin","product_name":"Blastin 75 WDG","product_name_bn":"ব্লাস্টিন ৭৫ ডব্লিউডিজি","registration_number":"AP-5082","generic_name":"Trifloxystrobin 25% + Tebuconazole 50%","formulation":"WDG","strength":"75%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, গম, পেঁয়াজ","recommended_pests":"ব্লাস্ট, খোলপোড়া, অ্যানথ্রাকনোজ","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_aci_reload","product_name":"Reload 18 SC","product_name_bn":"রিলোড ১৮ এসসি","registration_number":"AP-5322","generic_name":"Fipronil 6% + Thiamethoxam 12%","formulation":"SC","strength":"18%","pesticide_category":"Insecticide","recommended_crops":"ধান, মরিচ, শাকসবজি","recommended_pests":"মাজরা, বাদামী গাছ ফড়িং, থ্রিপস","dosage":"০.৫-১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_acibin","product_name":"Acibin 28 SC","product_name_bn":"এসিবিন ২৮ এসসি","registration_number":"AP-5619","generic_name":"Azoxystrobin + Cyproconazole","formulation":"SC","strength":"28%","pesticide_category":"Fungicide","recommended_crops":"ধান, গম, আলু, ভুট্টা","recommended_pests":"খোলপোড়া, ব্লাস্ট, পাতার দাগ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_sulphotox","product_name":"Sulphotox 80 WP","product_name_bn":"সালফোটক্স ৮০ ডব্লিউপি","registration_number":"AP-357","generic_name":"Sulphur","formulation":"WP","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা, কুমড়া","recommended_pests":"হলুদ মাকড়, লাল মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_aci_fightermax","product_name":"Fighter Max 5EC","product_name_bn":"ফাইটার ম্যাক্স ৫ ইসি","registration_number":"AP-5337","generic_name":"Lambda-Cyhalothrin","formulation":"EC","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি, আম","recommended_pests":"মাজরা, জাব পোকা, ফল ছিদ্রকারী","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_pyrazin","product_name":"Pyrazin 70WDG","product_name_bn":"পাইরাজিন ৭০ ডব্লিউডিজি","registration_number":"AP-4913","generic_name":"Pymetrozine + Nitenpyram","formulation":"WDG","strength":"70%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"বাদামী গাছ ফড়িং (কারেন্ট পোকা)","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_aci_acicarb","product_name":"Acicarb 85WP","product_name_bn":"এসিকার্ব ৮৫ ডব্লিউপি","registration_number":"AP-2900","generic_name":"Carbaryl","formulation":"WP","strength":"85%","pesticide_category":"Insecticide","recommended_crops":"শাকসবজি, ধান, তুলা","recommended_pests":"লেদা পোকা, পাতা খেকো পোকা","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_aci_aimcozim","product_name":"Aimcozim 50 WP","product_name_bn":"এইমকোজিম ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া, অ্যানথ্রাকনোজ","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_aci_differ","product_name":"Differ 300 EC","product_name_bn":"ডিফার ৩০০ ইসি","registration_number":"","generic_name":"Difenoconazole + Propiconazole","formulation":"EC","strength":"300 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, পেঁয়াজ, রসুন","recommended_pests":"খোলপোড়া, পার্পল ব্লচ, শীষ পচা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_conza","product_name":"Conza 5 EC","product_name_bn":"কনজা ৫ ইসি","registration_number":"","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শিম","recommended_pests":"খোলপোড়া, পাউডারি মিলডিউ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_camamix","product_name":"Camamix 750 WP","product_name_bn":"ক্যামামিক্স ৭৫০ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb 63% + Carbendazim 12%","formulation":"WP","strength":"75%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, মরিচ, আম","recommended_pests":"ধ্বসা রোগ, পাতার দাগ, ফল পচা","dosage":"২ গ্রাম/লিটার পানি","pack_size":"250 g","unit":"packet"},
+        {"id":"dae_pr_aci_acamite","product_name":"Acamite 1.8 EC","product_name_bn":"একামাইট ১.৮ ইসি","registration_number":"","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, পাট, চা","recommended_pests":"লাল ও হলুদ মাকড়, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_aci_platinum","product_name":"Platinum 20 SP","product_name_bn":"প্লাটিনাম ২০ এসপি","registration_number":"","generic_name":"Acetamiprid","formulation":"SP","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"শাকসবজি, মরিচ, ধান","recommended_pests":"জাব পোকা, সাদা মাছি, থ্রিপস","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_basf",
+      "company_name": "BASF Bangladesh Limited",
+      "company_name_bn": "বিএএসএফ বাংলাদেশ লিমিটেড",
+      "normalized_name": "basf bangladesh limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_basf_regent_3gr","product_name":"Regent 3GR","product_name_bn":"রিজেন্ট ৩জিআর","registration_number":"AP-497","generic_name":"Fipronil","formulation":"GR","strength":"0.3%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ, চা","recommended_pests":"মাজরা পোকা, উইপোকা, পাতা মোড়ানো","dosage":"১০ কেজি/হেক্টর (১.৩ কেজি/বিঘা)","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_basf_regent_50sc","product_name":"Regent 50 SC","product_name_bn":"রিজেন্ট ৫০ এসসি","registration_number":"AP-498","generic_name":"Fipronil","formulation":"SC","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ, মরিচ, বাঁধাকপি","recommended_pests":"মাজরা পোকা, থ্রিপস, উইপোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_basf_abate_50ec","product_name":"Abate 50 EC","product_name_bn":"অ্যাবেট ৫০ ইসি","registration_number":"PHP-117","generic_name":"Temephos","formulation":"EC","strength":"50%","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"মশার লার্ভা দমন","dosage":"সরকারি নির্দেশনা অনুযায়ী","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_basf_abate_1sg","product_name":"Abate 1 SG","product_name_bn":"অ্যাবেট ১ এসজি","registration_number":"PHP-152","generic_name":"Temephos","formulation":"SG","strength":"1%","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"মশার লার্ভা দমন","dosage":"জলাশয়ে নির্দেশনা অনুযায়ী","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_basf_fendona_10sc","product_name":"Fendona 10 SC","product_name_bn":"ফেন্ডোনা ১০ এসসি","registration_number":"PHP-24","generic_name":"Alpha-Cypermethrin","formulation":"SC","strength":"10%","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"মশা, মাছি ও গৃহস্থালী পোকা","dosage":"জনস্বাস্থ্য স্প্রে নির্দেশনা অনুযায়ী","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_basf_basta","product_name":"Basta 15 SL","product_name_bn":"বাস্টা ১৫ এসএল","registration_number":"","generic_name":"Glufosinate-Ammonium","formulation":"SL","strength":"15%","pesticide_category":"Herbicide","recommended_crops":"চা, ফলের বাগান ও অকৃষি জমি","recommended_pests":"চওড়া ও ঘাসজাতীয় আগাছা","dosage":"৫-৬ মি.লি./লিটার পানি","pack_size":"500 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_mcdonald",
+      "company_name": "McDonald Bangladesh (Pvt.) Limited",
+      "company_name_bn": "ম্যাকডোনাল্ড বাংলাদেশ প্রাঃ লিঃ",
+      "normalized_name": "mcdonald bangladesh pvt limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_mcd_knowin","product_name":"Knowin 50 WP","product_name_bn":"নোইন ৫০ ডব্লিউপি","registration_number":"AP-241","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, পেয়ারা, চা, শাকসবজি","recommended_pests":"খোলপোড়া, অ্যানথ্রাকনোজ, ডাই-ব্যাক, ব্ল্যাক রট","dosage":"১-২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_mcd_mcsulphur","product_name":"McSulphur 80 WP","product_name_bn":"ম্যাকসালফার ৮০ ডব্লিউপি","registration_number":"AP-367","generic_name":"Sulphur","formulation":"WP","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা, কুমড়া","recommended_pests":"হলুদ মাকড়, লাল মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_mcd_sumite","product_name":"Sumite 57 EC","product_name_bn":"সুমাইট ৫৭ ইসি","registration_number":"AP-360","generic_name":"Propargite","formulation":"EC","strength":"57%","pesticide_category":"Miticide","recommended_crops":"চা, বেগুন, মরিচ","recommended_pests":"লাল মাকড় (রেড স্পাইডার মাইট)","dosage":"১.৫-২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mcd_benefit","product_name":"Benefit 20 EC","product_name_bn":"বেনিফিট ২০ ইসি","registration_number":"AP-621","generic_name":"Carbosulfan","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, শাকসবজি","recommended_pests":"মাজরা, কারেন্ট পোকা, জাব পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mcd_abom","product_name":"Abom 1.8 EC","product_name_bn":"অ্যাবোম ১.৮ ইসি","registration_number":"AP-891","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা, চা","recommended_pests":"মাকড়, থ্রিপস, লিফ মাইনার","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_square",
+      "company_name": "Square Pharmaceuticals PLC (Crop Care)",
+      "company_name_bn": "স্কয়ার ফার্মাসিউটিক্যালস (ক্রপ কেয়ার)",
+      "normalized_name": "square pharmaceuticals plc crop care",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_sq_liva","product_name":"Liva 10 SG","product_name_bn":"লিভা ১০ এসজি","registration_number":"AP-6894","generic_name":"Emamectin Benzoate + Lufenuron","formulation":"SG","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"বাঁধাকপি, ভুট্টা, টমেটো, বেগুন","recommended_pests":"ফল আর্মিওয়ার্ম, লেদা পোকা, ছিদ্রকারী পোকা","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_sq_squareplus","product_name":"Square Plus 72 WP","product_name_bn":"স্কয়ার প্লাস ৭২ ডব্লিউপি","registration_number":"AP-5610","generic_name":"Metalaxyl 8% + Mancozeb 64%","formulation":"WP","strength":"72%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_sq_bismerthiazole","product_name":"Bismerthiazole 20WP","product_name_bn":"বিসমারথায়াজল ২০ ডব্লিউপি","registration_number":"AP-5630","generic_name":"Bismerthiazol","formulation":"WP","strength":"20%","pesticide_category":"Bactericide","recommended_crops":"ধান, শাকসবজি","recommended_pests":"পাতা পোড়া (ব্যাকটেরিয়াল লিফ ব্লাইট)","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_sq_impale","product_name":"Impale 20 EC","product_name_bn":"ইমপেল ২০ ইসি","registration_number":"AP-1270","generic_name":"Imidacloprid / Chlorpyrifos","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"শোষক ও চিবানো পোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_sq_potent","product_name":"Potent 250 EC","product_name_bn":"পোটেন্ট ২৫০ ইসি","registration_number":"AP-1143","generic_name":"Propiconazole","formulation":"EC","strength":"250 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, গম, কলা","recommended_pests":"খোলপোড়া, পাতার দাগ, মরিচা রোগ","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_sq_fortunate","product_name":"Fortunate 75 SP","product_name_bn":"ফরচুনেট ৭৫ এসপি","registration_number":"AP-515","generic_name":"Acephate","formulation":"SP","strength":"75%","pesticide_category":"Insecticide","recommended_crops":"চা, মরিচ, বেগুন, ধান","recommended_pests":"হেলোপেল্টিস, জাব পোকা, থ্রিপস","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_sq_bravo","product_name":"Bravo 50 SP","product_name_bn":"ব্রাভো ৫০ এসপি","registration_number":"AP-1105","generic_name":"Cartap Hydrochloride","formulation":"SP","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন","recommended_pests":"মাজরা পোকা, বাদামী গাছ ফড়িং","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_sq_prepona","product_name":"Prepona 700 EC","product_name_bn":"প্রিপোনা ৭০০ ইসি","registration_number":"","generic_name":"Profenofos + Cypermethrin","formulation":"EC","strength":"700 g/L","pesticide_category":"Insecticide","recommended_crops":"তুলা, বেগুন, শিম","recommended_pests":"ফল ও ডগা ছিদ্রকারী, বোলওয়ার্ম","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_mimpex",
+      "company_name": "Mimpex Agrochemicals Limited",
+      "company_name_bn": "মিমপেক্স এগ্রোকেমিক্যালস লিঃ",
+      "normalized_name": "mimpex agrochemicals limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_mim_linox","product_name":"Linox 9EC","product_name_bn":"লিনক্স ৯ ইসি","registration_number":"AP-3192","generic_name":"Fenoxaprop-P-Ethyl","formulation":"EC","strength":"9%","pesticide_category":"Herbicide","recommended_crops":"ধান, পাট, পেঁয়াজ","recommended_pests":"ঘাসজাতীয় আগাছা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_dumet","product_name":"Dumet 10EC","product_name_bn":"ডুমেট ১০ ইসি","registration_number":"AP-4577","generic_name":"Fenpropathrin","formulation":"EC","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, চা, শিম","recommended_pests":"মাকড়, থ্রিপস, জাব পোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_emiscore","product_name":"Emiscore 32.5SC","product_name_bn":"এমিস্কোর ৩২.৫ এসসি","registration_number":"AP-3252","generic_name":"Azoxystrobin + Difenoconazole","formulation":"SC","strength":"32.5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আলু, মরিচ, আম","recommended_pests":"খোলপোড়া, নাবি ধ্বসা, অ্যানথ্রাকনোজ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_mimsulfan","product_name":"Mimsulfan 20 EC","product_name_bn":"মিমসালফান ২০ ইসি","registration_number":"AP-830","generic_name":"Carbosulfan","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, পাট","recommended_pests":"মাজরা, কারেন্ট পোকা, জাব পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_monovit","product_name":"Monovit 80 WG","product_name_bn":"মনোভিট ৮০ ডব্লিউজি","registration_number":"AP-864","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা, কুমড়া","recommended_pests":"হলুদ ও লাল মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_mim_wonder","product_name":"Wonder 5WG","product_name_bn":"ওয়ান্ডার ৫ ডব্লিউজি","registration_number":"","generic_name":"Emamectin Benzoate","formulation":"WG","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"বাঁধাকপি, ভুট্টা, বেগুন","recommended_pests":"লেদা পোকা, ফল ছিদ্রকারী, আর্মিওয়ার্ম","dosage":"১ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_mim_mimtap","product_name":"Mimtap 50SP","product_name_bn":"মিমট্যাপ ৫০ এসপি","registration_number":"","generic_name":"Cartap","formulation":"SP","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা পোকা, বাদামী গাছ ফড়িং","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_mim_mimban","product_name":"MIMban 20EC","product_name_bn":"মিমব্যান ২০ ইসি","registration_number":"","generic_name":"Chlorpyrifos","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ, সবজি","recommended_pests":"মাটি ও পাতার পোকা, উইপোকা","dosage":"২.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_spike","product_name":"Spike 25WG","product_name_bn":"স্পাইক ২৫ ডব্লিউজি","registration_number":"","generic_name":"Thiamethoxam","formulation":"WG","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি, আম","recommended_pests":"বাদামী গাছ ফড়িং, জাব পোকা","dosage":"০.২৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_mim_mimphosate","product_name":"Mimphosate 480 SL","product_name_bn":"মিমফোসেট ৪৮০ এসএল","registration_number":"","generic_name":"Glyphosate","formulation":"SL","strength":"480 g/L","pesticide_category":"Herbicide","recommended_crops":"চা, বাগান ও পতিত জমি","recommended_pests":"সব ধরনের আগাছা","dosage":"৫-৭ মি.লি./লিটার পানি","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_narita","product_name":"Narita 10 EC","product_name_bn":"নারিতা ১০ ইসি","registration_number":"","generic_name":"Hexythiazox","formulation":"EC","strength":"10%","pesticide_category":"Miticide","recommended_crops":"চা, বেগুন, মরিচ","recommended_pests":"লাল ও হলুদ মাকড়ের ডিম ও নিম্প","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mim_ashameal","product_name":"Ashameal 72 WP","product_name_bn":"আশামিল ৭২ ডব্লিউপি","registration_number":"","generic_name":"Metalaxyl + Mancozeb","formulation":"WP","strength":"72%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_padma",
+      "company_name": "Padma Agro Sprayers Co. Ltd.",
+      "company_name_bn": "পদ্মা এগ্রো স্প্রেয়ার্স কোং লিঃ",
+      "normalized_name": "padma agro sprayers co ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_pad_vitasul","product_name":"Vitasul 80 WP","product_name_bn":"ভিটাসাল ৮০ ডব্লিউপি","registration_number":"AP-513","generic_name":"Sulphur","formulation":"WP","strength":"80%","pesticide_category":"Miticide","recommended_crops":"শসা, কুমড়া, পাট, চা","recommended_pests":"পাউডারি মিলডিউ, লাল ও হলুদ মাকড়","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_pad_zimguard","product_name":"Zimguard 50 WP","product_name_bn":"জিমগার্ড ৫০ ডব্লিউপি","registration_number":"AP-992","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া, অ্যানথ্রাকনোজ","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_pad_kilphate","product_name":"Kilphate 75 SP","product_name_bn":"কিলফেট ৭৫ এসপি","registration_number":"AP-2972","generic_name":"Acephate","formulation":"SP","strength":"75%","pesticide_category":"Insecticide","recommended_crops":"চা, মরিচ, বেগুন","recommended_pests":"হেলোপেল্টিস, জাব পোকা, থ্রিপস","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_pad_suncot","product_name":"Suncot Super 10EC","product_name_bn":"সানকট সুপার ১০ ইসি","registration_number":"AP-5663","generic_name":"Cypermethrin","formulation":"EC","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, শিম, তুলা, ঢেঁড়স","recommended_pests":"ডগা ও ফল ছিদ্রকারী, বোলওয়ার্ম","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_pad_daroon","product_name":"Daroon 80 WDG","product_name_bn":"দারুণ ৮০ ডব্লিউডিজি","registration_number":"AP-6279","generic_name":"Nitenpyram + Pymetrozine","formulation":"WDG","strength":"80%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"বাদামী গাছ ফড়িং (কারেন্ট পোকা)","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_pad_pheromone","product_name":"Padma Pheromone","product_name_bn":"পদ্মা ফেরোমন","registration_number":"AP(Bio)-93","generic_name":"Methyl Eugenol / Semiochemical","formulation":"VP","strength":"98%","pesticide_category":"Bio-Pesticide","recommended_crops":"আম, পেয়ারা, লাউ, কুমড়া","recommended_pests":"ফলের মাছি পোকা","dosage":"একরে ১০-১২টি ফাঁদ স্থাপন","pack_size":"1 pc","unit":"pcs"}
+      ]
+    },
+    {
+      "id": "dae_co_shetu",
+      "company_name": "Shetu Pesticides Limited",
+      "company_name_bn": "সেতু পেস্টিসাইডস লিঃ",
+      "normalized_name": "shetu pesticides limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_she_dimethion","product_name":"Dimethion 40 EC","product_name_bn":"ডাইমেথিয়ন ৪০ ইসি","registration_number":"AP-246","generic_name":"Dimethoate","formulation":"EC","strength":"40%","pesticide_category":"Insecticide","recommended_crops":"শাকসবজি, সরিষা, আম, চা","recommended_pests":"জাব পোকা, থ্রিপস, পাতা ফড়িং","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_she_dubble","product_name":"Dubble 25 EC","product_name_bn":"ডাবল ২৫ ইসি","registration_number":"AP-3886","generic_name":"Propiconazole / Difenoconazole","formulation":"EC","strength":"25%","pesticide_category":"Fungicide","recommended_crops":"ধান, গম, সবজি","recommended_pests":"খোলপোড়া, পাতার দাগ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_she_curenox","product_name":"Curenox 50 WG","product_name_bn":"কিউরেনক্স ৫০ ডব্লিউজি","registration_number":"AP-5089","generic_name":"Copper Oxychloride","formulation":"WG","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"আম, কলা, টমেটো, চা, পান","recommended_pests":"ব্যাকটেরিয়াল দাগ, পচা রোগ, ব্ল্যাক রট","dosage":"২.৫-৩ গ্রাম/লিটার পানি","pack_size":"250 g","unit":"packet"},
+        {"id":"dae_pr_she_penncozeb","product_name":"Penncozeb 80 WP","product_name_bn":"পেনকোজেব ৮০ ডব্লিউপি","registration_number":"AP-242","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, আম, পেঁয়াজ","recommended_pests":"নাবি ধ্বসা, আগাম ধ্বসা, পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_she_forastin","product_name":"Forastin 50 WP","product_name_bn":"ফোরাস্টিন ৫০ ডব্লিউপি","registration_number":"AP-511","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, অ্যানথ্রাকনোজ, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_she_saathi","product_name":"Saathi 10 WP","product_name_bn":"সাথী ১০ ডব্লিউপি","registration_number":"AP-923","generic_name":"Pyrazosulfuron-Ethyl","formulation":"WP","strength":"10%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"বার্ষিক ও বহুবর্ষজীবী আগাছা","dosage":"৬০ গ্রাম/একর","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_she_semkap","product_name":"Semkap 50 EC","product_name_bn":"সেমক্যাপ ৫০ ইসি","registration_number":"AP-1557","generic_name":"Phenthoate","formulation":"EC","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি","recommended_pests":"মাজরা, পাতা মোড়ানো, জাব পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_she_lethal","product_name":"Lethal 20 EC","product_name_bn":"লিথাল ২০ ইসি","registration_number":"AP-379","generic_name":"Chlorpyrifos","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ, সবজি","recommended_pests":"উইপোকা, মাটি ও শিকড়ের পোকা","dosage":"২.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_petrochem",
+      "company_name": "Petrochem (Bangladesh) Limited",
+      "company_name_bn": "পেট্রোকেম বাংলাদেশ লিঃ",
+      "normalized_name": "petrochem bangladesh limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_pet_champion","product_name":"Champion 77 WP","product_name_bn":"চ্যাম্পিয়ন ৭৭ ডব্লিউপি","registration_number":"AP-354","generic_name":"Copper Hydroxide","formulation":"WP","strength":"77%","pesticide_category":"Fungicide","recommended_crops":"টমেটো, আলু, আম, চা, পান","recommended_pests":"ব্যাকটেরিয়াল ব্লাইট, অ্যানথ্রাকনোজ, ডাউনি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_pet_nize","product_name":"Nize 20SP","product_name_bn":"নাইজ ২০ এসপি","registration_number":"AP-2056","generic_name":"Acetamiprid","formulation":"SP","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"মরিচ, বেগুন, শসা, ধান","recommended_pests":"জাব পোকা, সাদা মাছি, থ্রিপস","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_pet_thrive","product_name":"Thrive 48 EC","product_name_bn":"থ্রাইভ ৪৮ ইসি","registration_number":"AP-1305","generic_name":"Chlorpyrifos","formulation":"EC","strength":"48%","pesticide_category":"Insecticide","recommended_crops":"আখ, ধান, আলু","recommended_pests":"উইপোকা, কাটুই পোকা, মাজরা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_pet_sinmazeb","product_name":"Sinmazeb 80WP","product_name_bn":"সিনমাজেব ৮০ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, পেঁয়াজ","recommended_pests":"ধ্বসা রোগ ও পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_pet_gilzim","product_name":"Gilzim 50 WP","product_name_bn":"গিলজিম ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_pet_ferterra","product_name":"Ferterra 0.4G","product_name_bn":"ফেরটেরা ০.৪ জি","registration_number":"","generic_name":"Chlorantraniliprole","formulation":"GR","strength":"0.4%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ","recommended_pests":"মাজরা পোকা, পাতা মোড়ানো পোকা","dosage":"৪ কেজি/একর","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_pet_refree","product_name":"Refree 50SC","product_name_bn":"রেফ্রি ৫০ এসসি","registration_number":"","generic_name":"Fipronil","formulation":"SC","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"ধান, মরিচ, বাঁধাকপি","recommended_pests":"মাজরা, থ্রিপস","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_national_agricare",
+      "company_name": "National AgriCare Import & Export Ltd.",
+      "company_name_bn": "ন্যাশনাল এগ্রিকেয়ার ইমপোর্ট অ্যান্ড এক্সপোর্ট লিঃ",
+      "normalized_name": "national agricare import and export ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_na_abatin","product_name":"Abatin 1.8 EC","product_name_bn":"অ্যাবাটিন ১.৮ ইসি","registration_number":"AP-1017","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা, পাট, চা","recommended_pests":"লাল মাকড়, হলুদ মাকড়, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_na_cartaprid","product_name":"Cartaprid 95 SP","product_name_bn":"কার্টাপ্রিড ৯৫ এসপি","registration_number":"","generic_name":"Cartap + Acetamiprid","formulation":"SP","strength":"95%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা পোকা, বাদামী গাছ ফড়িং","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_na_naczeb","product_name":"Naczeb 80WP","product_name_bn":"নাকজেব ৮০ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, আম","recommended_pests":"নাবি ও আগাম ধ্বসা","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_na_antiborer","product_name":"Anti Borer 40 WDG","product_name_bn":"অ্যান্টি বোরার ৪০ ডব্লিউডিজি","registration_number":"","generic_name":"Thiamethoxam + Chlorantraniliprole","formulation":"WDG","strength":"40%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন","recommended_pests":"মাজরা পোকা, ফল ছিদ্রকারী","dosage":"১.৫ গ্রাম/১০ লিটার পানি","pack_size":"50 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_haychem",
+      "company_name": "Haychem (Bangladesh) Limited",
+      "company_name_bn": "হেকেম বাংলাদেশ লিমিটেড",
+      "normalized_name": "haychem bangladesh limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_hay_ambush","product_name":"Ambush 1.8 EC","product_name_bn":"অ্যামবুশ ১.৮ ইসি","registration_number":"AP-1241","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা, চা, পাট","recommended_pests":"লাল ও হলুদ মাকড়, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_hay_mancozeb","product_name":"Haymancozeb 80 WP","product_name_bn":"হেম্যানকোজেব ৮০ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, পেঁয়াজ","recommended_pests":"নাবি ধ্বসা, পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_hay_haycephate","product_name":"Haycephate 75SP","product_name_bn":"হেসেফেট ৭৫ এসপি","registration_number":"","generic_name":"Acephate","formulation":"SP","strength":"75%","pesticide_category":"Insecticide","recommended_crops":"চা, মরিচ, বেগুন","recommended_pests":"হেলোপেল্টিস, জাব পোকা, থ্রিপস","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_hay_haytap","product_name":"Haytap 50SP","product_name_bn":"হেট্যাপ ৫০ এসপি","registration_number":"","generic_name":"Cartap","formulation":"SP","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা পোকা, কারেন্ট পোকা","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_hay_speed","product_name":"Speed 71SG","product_name_bn":"স্পিড ৭১ এসজি","registration_number":"","generic_name":"Glyphosate Ammonium","formulation":"SG","strength":"71%","pesticide_category":"Herbicide","recommended_crops":"চা, বাগান ও পতিত জমি","recommended_pests":"সব ধরনের আগাছা","dosage":"৪-৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_eminence",
+      "company_name": "Eminence Chemical Industries Ltd.",
+      "company_name_bn": "এমিনেন্স কেমিক্যাল ইন্ডাস্ট্রিজ লিঃ",
+      "normalized_name": "eminence chemical industries ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_emi_sniper","product_name":"Sniper 10SC","product_name_bn":"স্নাইপার ১০ এসসি","registration_number":"AP-4565","generic_name":"Quizalofop-P-Ethyl","formulation":"SC","strength":"10%","pesticide_category":"Herbicide","recommended_crops":"পেঁয়াজ, রসুন, পাট, সয়াবিন","recommended_pests":"ঘাসজাতীয় আগাছা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_emi_wiper","product_name":"Wiper 18 WP","product_name_bn":"ওয়াইপার ১৮ ডব্লিউপি","registration_number":"AP-3220","generic_name":"Bensulfuron Methyl + Acetachlor","formulation":"WP","strength":"18%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"আগাছা দমন (চারা রোপণের পর)","dosage":"১০০ গ্রাম/একর","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_emi_emimite","product_name":"Emimite 57EC","product_name_bn":"এমিমাইট ৫৭ ইসি","registration_number":"AP-1159","generic_name":"Propargite","formulation":"EC","strength":"57%","pesticide_category":"Miticide","recommended_crops":"চা, বেগুন, মরিচ","recommended_pests":"লাল মাকড়","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_emi_emisulf","product_name":"Emisulf 80 WG","product_name_bn":"এমিসালফ ৮০ ডব্লিউজি","registration_number":"","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_emi_agrizim","product_name":"Agrizim 50 WP","product_name_bn":"এগ্রিজিম ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_emi_selectplus","product_name":"Select Plus 35 SC","product_name_bn":"সিলেক্ট প্লাস ৩৫ এসসি","registration_number":"","generic_name":"Azoxystrobin + Tebuconazole","formulation":"SC","strength":"35%","pesticide_category":"Fungicide","recommended_crops":"ধান, আলু, টমেটো, আম","recommended_pests":"ব্লাস্ট, খোলপোড়া, নাবি ধ্বসা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_intefa",
+      "company_name": "Intefa",
+      "company_name_bn": "মেসার্স ইন্টেফা",
+      "normalized_name": "intefa",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_int_sahar","product_name":"Sahar 80 WDG","product_name_bn":"সাহার ৮০ ডব্লিউডিজি","registration_number":"AP-1635","generic_name":"Sulphur","formulation":"WDG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা, কুমড়া","recommended_pests":"হলুদ ও লাল মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_int_dafa","product_name":"Dafa 33 EC","product_name_bn":"দাফা ৩৩ ইসি","registration_number":"AP-5158","generic_name":"Pendimethalin","formulation":"EC","strength":"34.74%","pesticide_category":"Herbicide","recommended_crops":"পেঁয়াজ, রসুন, আলু, ভুট্টা","recommended_pests":"বার্ষিক ঘাস ও চওড়া পাতার আগাছা","dosage":"৩-৪ মি.লি./লিটার পানি","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_int_jamir","product_name":"Jamir 20EC","product_name_bn":"জমির ২০ ইসি","registration_number":"AP-5524","generic_name":"Pyriproxyfen + Fenpropathrin","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"পাট, শাকসবজি, তুলা","recommended_pests":"বিছা পোকা, সাদা মাছি, জাব পোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_int_dara","product_name":"Dara 15 EC","product_name_bn":"দারা ১৫ ইসি","registration_number":"AP-5832","generic_name":"Quizalofop-P-Ethyl","formulation":"EC","strength":"15%","pesticide_category":"Herbicide","recommended_crops":"পেঁয়াজ, রসুন, পাট, মসুর","recommended_pests":"ঘাসজাতীয় আগাছা","dosage":"১.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_int_tasla","product_name":"Tasla 10 WP","product_name_bn":"তাসলা ১০ ডব্লিউপি","registration_number":"PHP-344","generic_name":"Public Health Vector Control","formulation":"WP","strength":"10%","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"মশা ও কীটপতঙ্গ দমন","dosage":"সরকারি নির্দেশনা অনুযায়ী","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_atherton",
+      "company_name": "Atherton Imbros Co. Ltd.",
+      "company_name_bn": "অ্যাথারটন ইমব্রোস কোং লিঃ",
+      "normalized_name": "atherton imbros co ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_ath_aroma","product_name":"Aroma Plus 80 WDG","product_name_bn":"অ্যারোমা প্লাস ৮০ ডব্লিউডিজি","registration_number":"","generic_name":"Sulphur","formulation":"WDG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_ath_vulcan","product_name":"Vulcan 50 WP","product_name_bn":"ভলকান ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, সবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_ath_amcolux","product_name":"Amcolux 25 EC","product_name_bn":"অ্যামকোলাক্স ২৫ ইসি","registration_number":"","generic_name":"Quinalphos","formulation":"EC","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"ধান, পাট, চা","recommended_pests":"মাজরা, বিছা পোকা, পাতা মোড়ানো","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_ath_entrust","product_name":"Entrust 45 SC","product_name_bn":"এনট্রাস্ট ৪৫ এসসি","registration_number":"","generic_name":"Spinosad","formulation":"SC","strength":"45%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, বাঁধাকপি, মরিচ","recommended_pests":"থ্রিপস, লেদা পোকা, ফল ছিদ্রকারী","dosage":"০.৩ মি.লি./লিটার পানি","pack_size":"50 ml","unit":"bottle"},
+        {"id":"dae_pr_ath_amcofit","product_name":"Amcofit 50 EC","product_name_bn":"অ্যামকোফিট ৫০ ইসি","registration_number":"","generic_name":"Pretilachlor","formulation":"EC","strength":"50%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"শ্যামা ও আগাছা দমন","dosage":"৪০০ মি.লি./একর","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_ath_amcozole","product_name":"Amcozole 5 EC","product_name_bn":"অ্যামকোজল ৫ ইসি","registration_number":"","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, পাউডারি মিলডিউ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_biotech",
+      "company_name": "Biotech Agrovet",
+      "company_name_bn": "বায়োটেক এগ্রোভেট",
+      "normalized_name": "biotech agrovet",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_bio_xzone","product_name":"X-Zone 40WG","product_name_bn":"এক্স-জোন ৪০ ডব্লিউজি","registration_number":"AP-5500","generic_name":"Thiamethoxam + Emamectin Benzoate","formulation":"WG","strength":"40%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, ভুট্টা","recommended_pests":"মাজরা, কারেন্ট পোকা, লেদা পোকা","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_bio_indicin","product_name":"Indicin 18 WP","product_name_bn":"ইন্ডিসিন ১৮ ডব্লিউপি","registration_number":"AP-4338","generic_name":"Bensulfuron Methyl + Acetachlor","formulation":"WP","strength":"18%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"ধান ক্ষেতের আগাছা","dosage":"১০০ গ্রাম/একর","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_bio_bayozent","product_name":"Bayozent 50 SC","product_name_bn":"বায়োজেন্ট ৫০ এসসি","registration_number":"AP-2799","generic_name":"Fipronil","formulation":"SC","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"ধান, মরিচ, বাঁধাকপি","recommended_pests":"মাজরা, থ্রিপস","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bio_neustin","product_name":"Neustin 50 WP","product_name_bn":"নিউস্টিন ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, সবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_bio_biomectin","product_name":"Biomectin 5 WDG","product_name_bn":"বায়োমেকটিন ৫ ডব্লিউডিজি","registration_number":"","generic_name":"Emamectin Benzoate","formulation":"WDG","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"বাঁধাকপি, বেগুন, ভুট্টা","recommended_pests":"লেদা পোকা, ফল ছিদ্রকারী","dosage":"১ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_upl",
+      "company_name": "United Phosphorus (Bangladesh) Ltd.",
+      "company_name_bn": "ইউনাইটেড ফসফরাস বাংলাদেশ লিঃ (ইউপিএল)",
+      "normalized_name": "united phosphorus bangladesh ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_upl_viraat","product_name":"Viraat 23 EC","product_name_bn":"বিরাট ২৩ ইসি","registration_number":"","generic_name":"Quinalphos 20% + Cypermethrin 3%","formulation":"EC","strength":"23%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, তুলা, ধান","recommended_pests":"ফল ছিদ্রকারী, বোলওয়ার্ম, মাজরা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_upl_shincar","product_name":"Shincar 50 WP","product_name_bn":"শিনকার ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, অ্যানথ্রাকনোজ","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_upl_kinalux","product_name":"Kinalux 25 EC","product_name_bn":"কিনালাক্স ২৫ ইসি","registration_number":"","generic_name":"Quinalphos","formulation":"EC","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"ধান, চা, পাট","recommended_pests":"পাতা মোড়ানো, বিছা পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_upl_insuf","product_name":"Insuf 80 WP","product_name_bn":"ইনসাফ ৮০ ডব্লিউপি","registration_number":"","generic_name":"Sulphur","formulation":"WP","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"লাল ও হলুদ মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_upl_saaf","product_name":"Saaf 75 WP","product_name_bn":"সাফ ৭৫ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim 12% + Mancozeb 63%","formulation":"WP","strength":"75%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, আম, পেঁয়াজ","recommended_pests":"নাবি ধ্বসা, অ্যানথ্রাকনোজ, পাতার দাগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"250 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_corbel",
+      "company_name": "Corbel International Limited",
+      "company_name_bn": "করবেল ইন্টারন্যাশনাল লিমিটেড",
+      "normalized_name": "corbel international limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_cor_ficor","product_name":"Ficor 50 SC","product_name_bn":"ফিকর ৫০ এসসি","registration_number":"","generic_name":"Fipronil","formulation":"SC","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"ধান, মরিচ","recommended_pests":"মাজরা, থ্রিপস","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_cor_corozole","product_name":"Corozole 250EC","product_name_bn":"কোরোজল ২৫০ ইসি","registration_number":"","generic_name":"Propiconazole","formulation":"EC","strength":"250 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, গম, কলা","recommended_pests":"খোলপোড়া, মরিচা রোগ","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_cor_acmesulf","product_name":"Acmesulf 80WDG","product_name_bn":"একমেসালফ ৮০ ডব্লিউডিজি","registration_number":"","generic_name":"Sulphur","formulation":"WDG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_cor_beltap","product_name":"Beltap 4 GL","product_name_bn":"বেলট্যাপ ৪ জিএল","registration_number":"","generic_name":"Cartap Hydrochloride","formulation":"GR","strength":"4%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা পোকা","dosage":"১.৫ কেজি/বিঘা","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_cor_fencid","product_name":"Fencid 20EC","product_name_bn":"ফেনসিড ২০ ইসি","registration_number":"","generic_name":"Fenvalerate","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, তুলা, শিম","recommended_pests":"ফল ছিদ্রকারী, বোলওয়ার্ম","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_larsen",
+      "company_name": "Larsen Chemical Industries (Pvt.) Ltd.",
+      "company_name_bn": "লারসেন কেমিক্যাল ইন্ডাস্ট্রিজ প্রাঃ লিঃ",
+      "normalized_name": "larsen chemical industries pvt ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_lar_larsimite","product_name":"Larsimite 10EC","product_name_bn":"লারসিমাইট ১০ ইসি","registration_number":"","generic_name":"Hexythiazox","formulation":"EC","strength":"10%","pesticide_category":"Miticide","recommended_crops":"চা, পাট, বেগুন","recommended_pests":"লাল মাকড়, হলুদ মাকড়","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_lar_coramin","product_name":"Coramin 25SC","product_name_bn":"কোরামিন ২৫ এসসি","registration_number":"","generic_name":"Clothianidin + Lambda-Cyhalothrin","formulation":"SC","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি","recommended_pests":"মাজরা, কারেন্ট পোকা, জাব পোকা","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_lar_larconil","product_name":"Larconil 72 WP","product_name_bn":"লারকোনিল ৭২ ডব্লিউপি","registration_number":"","generic_name":"Metalaxyl + Mancozeb","formulation":"WP","strength":"72%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_lar_bismark","product_name":"Bismark 20 SP","product_name_bn":"বিসমার্ক ২০ এসপি","registration_number":"","generic_name":"Acetamiprid","formulation":"SP","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"মরিচ, বেগুন, শসা","recommended_pests":"জাব পোকা, সাদা মাছি, থ্রিপস","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_lar_limozin","product_name":"Limozin 50 EC","product_name_bn":"লিমোজিন ৫০ ইসি","registration_number":"","generic_name":"Pretilachlor","formulation":"EC","strength":"50%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"শ্যামা ও চওড়া পাতার আগাছা","dosage":"৪০০ মি.লি./একর","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_lar_lcisuper","product_name":"LCI Super 80 WDG","product_name_bn":"এলসিআই সুপার ৮০ ডব্লিউডিজি","registration_number":"","generic_name":"Sulphur","formulation":"WDG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_seatrade",
+      "company_name": "Sea Trade Fertilizer Ltd.",
+      "company_name_bn": "সি ট্রেড ফার্টিলাইজার লিঃ",
+      "normalized_name": "sea trade fertilizer ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_sea_seaovit","product_name":"Seaovit 80 WG","product_name_bn":"সিওভিট ৮০ ডব্লিউজি","registration_number":"","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_sea_dhanshiri","product_name":"Dhan Shiri 45SC","product_name_bn":"ধানসিঁড়ি ৪৫ এসসি","registration_number":"","generic_name":"Azoxystrobin + Propiconazole","formulation":"SC","strength":"45%","pesticide_category":"Fungicide","recommended_crops":"ধান","recommended_pests":"খোলপোড়া, ব্লাস্ট","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_sea_dmethrin","product_name":"d-Methrin 2.5 EC","product_name_bn":"ডি-মেথ্রিন ২.৫ ইসি","registration_number":"","generic_name":"Deltamethrin","formulation":"EC","strength":"2.5%","pesticide_category":"Insecticide","recommended_crops":"বেগুন, শিম, সরিষা","recommended_pests":"ফল ছিদ্রকারী, জাব পোকা","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_sea_cornet","product_name":"Cornet 50 WP","product_name_bn":"করনেট ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_chens",
+      "company_name": "Chens Crop Science Bangladesh Ltd.",
+      "company_name_bn": "চেনস ক্রপ সায়েন্স বাংলাদেশ লিঃ",
+      "normalized_name": "chens crop science bangladesh ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_che_lalteer","product_name":"Lal Teer Insuf 80WDG","product_name_bn":"লাল তীর ইনসাফ ৮০ ডব্লিউডিজি","registration_number":"","generic_name":"Sulphur","formulation":"WDG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, শসা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_che_cuprofix","product_name":"Cuprofix 30 Disperss","product_name_bn":"কিউপ্রোফিক্স ৩০ ডিস্পার্স","registration_number":"","generic_name":"Copper Sulphate + Mancozeb","formulation":"WDG","strength":"30%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, আম","recommended_pests":"নাবি ধ্বসা, অ্যানথ্রাকনোজ","dosage":"২.৫ গ্রাম/লিটার পানি","pack_size":"250 g","unit":"packet"},
+        {"id":"dae_pr_che_uniquat","product_name":"Uniquat 20 SL","product_name_bn":"ইউনিকোয়াট ২০ এসএল","registration_number":"","generic_name":"Paraquat Dichloride","formulation":"SL","strength":"20%","pesticide_category":"Herbicide","recommended_crops":"চা, বাগান ও পতিত জমি","recommended_pests":"সবুজ আগাছা দমন","dosage":"৫ মি.লি./লিটার পানি","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_che_unizoom","product_name":"Unizoom 50WP","product_name_bn":"ইউনিজুম ৫০ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim","formulation":"WP","strength":"50%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম, সবজি","recommended_pests":"খোলপোড়া, ঢলে পড়া","dosage":"১ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_fasal",
+      "company_name": "Fasal Agro Industries Ltd.",
+      "company_name_bn": "ফসল এগ্রো ইন্ডাস্ট্রিজ লিঃ",
+      "normalized_name": "fasal agro industries ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_fas_ulka","product_name":"Ulka 35 SC","product_name_bn":"উল্কা ৩৫ এসসি","registration_number":"","generic_name":"Thiamethoxam + Lambda-Cyhalothrin","formulation":"SC","strength":"35%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, শাকসবজি","recommended_pests":"মাজরা, কারেন্ট পোকা, জাব পোকা","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_fas_faron","product_name":"Faron 5EC","product_name_bn":"ফারোন ৫ ইসি","registration_number":"","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম","recommended_pests":"খোলপোড়া, পাউডারি মিলডিউ","dosage":"১ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_fas_fasalmax","product_name":"Fasal Max 1.8 EC","product_name_bn":"ফসল ম্যাক্স ১.৮ ইসি","registration_number":"","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা","recommended_pests":"লাল ও হলুদ মাকড়, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_fas_dangal","product_name":"Dangal 50 WDG","product_name_bn":"দাঙ্গাল ৫০ ডব্লিউডিজি","registration_number":"","generic_name":"Pymetrozine","formulation":"WDG","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"বাদামী গাছ ফড়িং","dosage":"০.৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_mamun",
+      "company_name": "Mamun Agro Products Ltd.",
+      "company_name_bn": "মামুন এগ্রো প্রোডাক্টস লিঃ",
+      "normalized_name": "mamun agro products ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_mam_moontap","product_name":"Moontap 50 SP","product_name_bn":"মুনট্যাপ ৫০ এসপি","registration_number":"","generic_name":"Cartap Hydrochloride","formulation":"SP","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"বাদামী গাছ ফড়িং, মাজরা পোকা","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_mam_moncut","product_name":"Moncut 20 SL","product_name_bn":"মনকাট ২০ এসএল","registration_number":"","generic_name":"Imidacloprid","formulation":"SL","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, আম, শাকসবজি","recommended_pests":"বাদামী গাছ ফড়িং, জাব পোকা","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mam_zabat","product_name":"Zabat 25 WG","product_name_bn":"জাবাত ২৫ ডব্লিউজি","registration_number":"","generic_name":"Thiamethoxam","formulation":"WG","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"ধান, সরিষা, চা","recommended_pests":"জাব পোকা, কারেন্ট পোকা, হেলোপেল্টিস","dosage":"০.২৫ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_mam_tartar","product_name":"Tartar 1.8 EC","product_name_bn":"টার্টার ১.৮ ইসি","registration_number":"","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"তুলা, বেগুন, মরিচ","recommended_pests":"মাকড়, বোলওয়ার্ম, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_mam_mycosul","product_name":"Mycosul 80 WDG","product_name_bn":"মাইকোসাল ৮০ ডব্লিউডিজি","registration_number":"","generic_name":"Sulphur","formulation":"WDG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, কুমড়া","recommended_pests":"হলুদ ও লাল মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_mam_mzeb","product_name":"M-Zeb 80 WP","product_name_bn":"এম-জেব ৮০ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"টমেটো, আলু","recommended_pests":"আগাম ও নাবি ধ্বসা","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_mam_metazeb","product_name":"Metazeb 72 WP","product_name_bn":"মেটাজেব ৭২ ডব্লিউপি","registration_number":"","generic_name":"Mancozeb 64% + Metalaxyl 8%","formulation":"WP","strength":"72%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো","recommended_pests":"নাবি ধ্বসা রোগ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_mam_tall","product_name":"Tall 25 EC","product_name_bn":"টল ২৫ ইসি","registration_number":"","generic_name":"Propiconazole","formulation":"EC","strength":"25%","pesticide_category":"Fungicide","recommended_crops":"কলা, চীনাবাদাম, ধান","recommended_pests":"সিগাটোকা, মরিচা রোগ, খোলপোড়া","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_ispahani",
+      "company_name": "Ispahani Agro Limited",
+      "company_name_bn": "ইস্পাহানি এগ্রো লিমিটেড",
+      "normalized_name": "ispahani agro limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_isp_biochamak","product_name":"Bio-Chamak 1 EW","product_name_bn":"বায়ো-চমক ১ ইডব্লিউ","registration_number":"AP-BIO-65","generic_name":"Celastrus angulatus 1% EW","formulation":"EW","strength":"1%","pesticide_category":"Bio-Pesticide","recommended_crops":"ধান, বেগুন, বাঁধাকপি, ভুট্টা","recommended_pests":"মাজরা, কারেন্ট পোকা, পাতা মোড়ানো, ফল ছিদ্রকারী, আর্মিওয়ার্ম","dosage":"১-১.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_isp_bioclean","product_name":"Bio-Clean 5 SL","product_name_bn":"বায়ো-ক্লিন ৫ এসএল","registration_number":"","generic_name":"D-Limonene 5% SL","formulation":"SL","strength":"5%","pesticide_category":"Bio-Pesticide","recommended_crops":"বেগুন, মরিচ, টমেটো, শাকসবজি","recommended_pests":"সাদা মাছি, মিলিবাগ, জাব পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_isp_bioderma","product_name":"Bio-Derma Powder","product_name_bn":"বায়ো-ডার্মা পাউডার","registration_number":"","generic_name":"Trichoderma harzianum","formulation":"WP","strength":"Biological","pesticide_category":"Bio-Fungicide","recommended_crops":"আলু, টমেটো, বেগুন, মরিচ, শসা","recommended_pests":"গোড়া পচা, ঢলে পড়া (উইল্ট), চারা ধ্বসা","dosage":"৫ গ্রাম/লিটার পানি বা বীজ ও মাটি শোধন","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_isp_biobtk","product_name":"Bio-BTK","product_name_bn":"বায়ো-বিটিকে","registration_number":"","generic_name":"Bacillus thuringiensis var. kurstaki","formulation":"WP","strength":"Biological","pesticide_category":"Bio-Pesticide","recommended_crops":"বাঁধাকপি, ফুলকপি, টমেটো, বেগুন","recommended_pests":"লেদা পোকা, ফল ও ডগা ছিদ্রকারী","dosage":"১.৫ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_semco",
+      "company_name": "SEMCO Corporation Ltd.",
+      "company_name_bn": "সেমকো কর্পোরেশন লিঃ",
+      "normalized_name": "semco corporation ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_sem_microthiol","product_name":"Microthiol Special 80 WG","product_name_bn":"মাইক্রোথিওল স্পেশাল ৮০ ডব্লিউজি","registration_number":"AP-1028","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা, আম, শসা","recommended_pests":"লাল ও হলুদ মাকড়, পাউডারি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"500 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_fmc",
+      "company_name": "FMC Bangladesh",
+      "company_name_bn": "এফএমসি বাংলাদেশ",
+      "normalized_name": "fmc bangladesh",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_fmc_coragen","product_name":"Coragen 18.5 SC","product_name_bn":"কোরাজেন ১৮.৫ এসসি","registration_number":"","generic_name":"Chlorantraniliprole","formulation":"SC","strength":"18.5%","pesticide_category":"Insecticide","recommended_crops":"ধান, ভুট্টা, বাঁধাকপি, বেগুন, টমেটো","recommended_pests":"মাজরা পোকা, ফল ছিদ্রকারী, আর্মিওয়ার্ম","dosage":"০.৩ মি.লি./লিটার পানি","pack_size":"60 ml","unit":"bottle"},
+        {"id":"dae_pr_fmc_marshal","product_name":"Marshal 20 EC","product_name_bn":"মার্শাল ২০ ইসি","registration_number":"","generic_name":"Carbosulfan","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"ধান, বেগুন, পাট","recommended_pests":"মাজরা, জাব পোকা, শোষক পোকা","dosage":"২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_corteva",
+      "company_name": "Corteva Agriscience Bangladesh",
+      "company_name_bn": "কর্টেভা এগ্রিসায়েন্স বাংলাদেশ",
+      "normalized_name": "corteva agriscience bangladesh",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_cor_curzate","product_name":"Curzate M8 72 WP","product_name_bn":"কারজেট এম৮ ৭২ ডব্লিউপি","registration_number":"","generic_name":"Cymoxanil 8% + Mancozeb 64%","formulation":"WP","strength":"72%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, শসা","recommended_pests":"নাবি ধ্বসা, ডাউনি মিলডিউ","dosage":"২ গ্রাম/লিটার পানি","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_cor_dursban","product_name":"Dursban 20 EC","product_name_bn":"ডার্সবান ২০ ইসি","registration_number":"","generic_name":"Chlorpyrifos","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"আখ, শাকসবজি, ধান","recommended_pests":"উইপোকা ও মাটির পোকা","dosage":"২.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_adama",
+      "company_name": "ADAMA Bangladesh",
+      "company_name_bn": "আদামা বাংলাদেশ",
+      "normalized_name": "adama bangladesh",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_ada_roundup","product_name":"Roundup 41 SL","product_name_bn":"রাউন্ডআপ ৪১ এসএল","registration_number":"","generic_name":"Glyphosate","formulation":"SL","strength":"41%","pesticide_category":"Herbicide","recommended_crops":"চা, বাগান ও পতিত জমি","recommended_pests":"বার্ষিক ও বহুবর্ষজীবী আগাছা","dosage":"৫-৭ মি.লি./লিটার পানি","pack_size":"500 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_petrochemagro",
+      "company_name": "Petrochem Agro Industries Limited",
+      "company_name_bn": "পেট্রোকেম এগ্রো ইন্ডাস্ট্রিজ লিঃ",
+      "normalized_name": "petrochem agro industries limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_pai_avance","product_name":"Avance 25EC","product_name_bn":"অ্যাভান্স ২৫ ইসি","registration_number":"","generic_name":"Propiconazole","formulation":"EC","strength":"25%","pesticide_category":"Fungicide","recommended_crops":"ধান, গম","recommended_pests":"খোলপোড়া ও পাতার দাগ","dosage":"০.৫ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_pai_pmectin","product_name":"Pmectin 1.8 EC","product_name_bn":"পিমেকটিন ১.৮ ইসি","registration_number":"","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা","recommended_pests":"লাল ও হলুদ মাকড়, থ্রিপস","dosage":"১.২ মি.লি./লিটার পানি","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_sqnafis",
+      "company_name": "SQ Nafis Crop Care Ltd.",
+      "company_name_bn": "এসকিউ নাফিস ক্রপ কেয়ার লিঃ",
+      "normalized_name": "sq nafis crop care ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_sqn_muntaha","product_name":"Muntaha 70 WDG","product_name_bn":"মুনতাহা ৭০ ডব্লিউডিজি","registration_number":"","generic_name":"Imidacloprid / Pymetrozine","formulation":"WDG","strength":"70%","pesticide_category":"Insecticide","recommended_crops":"ধান, শাকসবজি","recommended_pests":"বাদামী গাছ ফড়িং, জাব পোকা","dosage":"০.৩ গ্রাম/লিটার পানি","pack_size":"50 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_russellipm",
+      "company_name": "Russell IPM Bangladesh Ltd.",
+      "company_name_bn": "রাসেল আইপিএম বাংলাদেশ লিঃ",
+      "normalized_name": "russell ipm bangladesh ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_rus_ferolite","product_name":"Ferolite Fruit Fly Lure","product_name_bn":"ফেরোলাইট ফ্রুট ফ্লাই লুর","registration_number":"","generic_name":"Pheromone Semiochemical Lure","formulation":"VP","strength":"Biological","pesticide_category":"Bio-Pesticide","recommended_crops":"আম, পেয়ারা, লাউ, কুমড়া","recommended_pests":"ফলের মাছি পোকা","dosage":"একরে ১০টি ফাঁদ","pack_size":"1 pc","unit":"pcs"},
+        {"id":"dae_pr_rus_culure","product_name":"Cu-Lure Pheromone","product_name_bn":"কিউ-লুর ফেরোমন","registration_number":"","generic_name":"Cue-Lure","formulation":"VP","strength":"Biological","pesticide_category":"Bio-Pesticide","recommended_crops":"লাউ, কুমড়া, ঝিঙ্গা, করলা","recommended_pests":"কুমড়ার মাছি পোকা","dosage":"একরে ১০টি ফাঁদ","pack_size":"1 pc","unit":"pcs"}
+      ]
+    },
+    {
+      "id": "dae_co_absolve",
+      "company_name": "Absolve Crop Care",
+      "company_name_bn": "অ্যাবসল্ভ ক্রপ কেয়ার",
+      "normalized_name": "absolve crop care",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_abs_katsat","product_name":"Katsat 95 SP","product_name_bn":"ক্যাটস্যাট ৯৫ এসপি","registration_number":"","generic_name":"Cartap + Acetamiprid","formulation":"SP","strength":"95%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা ও বাদামী গাছ ফড়িং","dosage":"","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_advanced_agri",
+      "company_name": "Advanced Agricultural Industries Ltd.",
+      "company_name_bn": "অ্যাডভান্সড এগ্রিকালচারাল ইন্ডাস্ট্রিজ লিঃ",
+      "normalized_name": "advanced agricultural industries ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_aai_adhezole_plus","product_name":"Adhezole Plus 25 SC","product_name_bn":"অ্যাডেজোল প্লাস ২৫ এসসি","registration_number":"AP-3929","generic_name":"Difenoconazole + Propiconazole","formulation":"SC","strength":"25%","pesticide_category":"Fungicide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_alpha_agro",
+      "company_name": "Alpha Agro Limited",
+      "company_name_bn": "আলফা এগ্রো লিমিটেড",
+      "normalized_name": "alpha agro limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_alp_jinazole","product_name":"Jinazole 28 SC","product_name_bn":"জিনাজোল ২৮ এসসি","registration_number":"AP-4695","generic_name":"Azoxystrobin + Difenoconazole","formulation":"SC","strength":"28%","pesticide_category":"Fungicide","recommended_crops":"মিষ্টি কুমড়া, গম","recommended_pests":"পাউডারি মিলডিউ, পাতার ব্লাইট","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_alp_chlorpyrifos","product_name":"Alpha Chlorpyrifos 20 EC","product_name_bn":"আলফা ক্লোরপাইরিফস ২০ ইসি","registration_number":"AP-6298","generic_name":"Chlorpyrifos","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_alp_cosavet","product_name":"Cosavet DF","product_name_bn":"কোসাভেট ডিএফ","registration_number":"AP-397","generic_name":"Sulphur","formulation":"DF","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট","recommended_pests":"হলুদ মাকড়","dosage":"","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_alp_fenfen","product_name":"Fenfen 20 EC","product_name_bn":"ফেনফেন ২০ ইসি","registration_number":"AP-327","generic_name":"Fenvalerate","formulation":"EC","strength":"20%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_alp_monophos","product_name":"Monophos 40 WSC","product_name_bn":"মনোফস ৪০ ডব্লিউএসসি","registration_number":"AP-328","generic_name":"Monocrotophos","formulation":"WSC","strength":"40%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_alp_coil","product_name":"Alpha Mosquito Coil","product_name_bn":"আলফা মস্কুইটো কয়েল","registration_number":"PHP-176","generic_name":"","formulation":"","strength":"","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"মশা","dosage":"","pack_size":"1 box","unit":"pcs"}
+      ]
+    },
+    {
+      "id": "dae_co_anika",
+      "company_name": "Anika Enterprise",
+      "company_name_bn": "আনিকা এন্টারপ্রাইজ",
+      "normalized_name": "anika enterprise",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_ani_nikizeb","product_name":"Nikizeb 80 WP","product_name_bn":"নিকোজেব ৮০ ডব্লিউপি","registration_number":"AP-2146","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো","recommended_pests":"নাবি ধ্বসা","dosage":"","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_ani_dizizol","product_name":"Dizizol 10G","product_name_bn":"ডিজিজোল ১০জি","registration_number":"","generic_name":"Diazinon","formulation":"GR","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা ও মাটির পোকা","dosage":"","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_ani_aloasafe","product_name":"Aloa Safe 1.8 EC","product_name_bn":"অ্যালোয়া সেফ ১.৮ ইসি","registration_number":"","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_ani_anilam","product_name":"Anilam 2.5 EC","product_name_bn":"অ্যানিলাম ২.৫ ইসি","registration_number":"","generic_name":"Lambda-Cyhalothrin","formulation":"EC","strength":"2.5%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_bai_agri",
+      "company_name": "BAI Agricultural Industries Limited",
+      "company_name_bn": "বিএআই এগ্রিকালচারাল ইন্ডাস্ট্রিজ লিমিটেড",
+      "normalized_name": "bai agricultural industries limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_bai_baimethrin","product_name":"Baimethrin 10 EC","product_name_bn":"বাইমেথ্রিন ১০ ইসি","registration_number":"","generic_name":"Cypermethrin","formulation":"EC","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bai_multiplex","product_name":"Multiplex 80 WG","product_name_bn":"মাল্টিপ্লেক্স ৮০ ডব্লিউজি","registration_number":"","generic_name":"Azocyclotin + Acetamiprid","formulation":"WG","strength":"80%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_bai_baisulphur","product_name":"Baisulphur 80 WG","product_name_bn":"বাইসালফার ৮০ ডব্লিউজি","registration_number":"","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"চা, পাট","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"","pack_size":"500 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_brother_ent",
+      "company_name": "M/S Brother Enterprise Ltd.",
+      "company_name_bn": "মেসার্স ব্রাদার এন্টারপ্রাইজ লিঃ",
+      "normalized_name": "brother enterprise ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_bro_razfuran","product_name":"Razfuran 5G","product_name_bn":"রাজফুরান ৫জি","registration_number":"","generic_name":"Carbofuran","formulation":"GR","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"ধান, আখ","recommended_pests":"মাজরা ও নেমাটোড","dosage":"","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_bro_siamthrin","product_name":"Siamthrin 10 EC","product_name_bn":"সিয়ামথ্রিন ১০ ইসি","registration_number":"","generic_name":"Cypermethrin","formulation":"EC","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_bro_baiconazole","product_name":"Baiconazole 5 EC","product_name_bn":"বাইকোনাজল ৫ ইসি","registration_number":"","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম","recommended_pests":"খোলপোড়া","dosage":"","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_corbel_chemical",
+      "company_name": "Corbel Chemical Industries Limited",
+      "company_name_bn": "করবেল কেমিক্যাল ইন্ডাস্ট্রিজ লিমিটেড",
+      "normalized_name": "corbel chemical industries limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_cci_corozeb","product_name":"Corozeb 80 WP","product_name_bn":"কোরোজেব ৮০ ডব্লিউপি","registration_number":"AP-711","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো","recommended_pests":"নাবি ধ্বসা","dosage":"","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_cci_corofen","product_name":"Corofen 50 EC","product_name_bn":"কোরোফেন ৫০ ইসি","registration_number":"AP-678","generic_name":"Fenitrothion","formulation":"EC","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_cci_corostar","product_name":"Corostar 25 EC","product_name_bn":"কোরোস্টার ২৫ ইসি","registration_number":"AP-576","generic_name":"Oxadiazon","formulation":"EC","strength":"25%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"আগাছা","dosage":"","pack_size":"500 ml","unit":"bottle"},
+        {"id":"dae_pr_cci_alcor","product_name":"Alcor 56% TB","product_name_bn":"অ্যালকর ৫৬% টিবি","registration_number":"AP-661","generic_name":"Aluminium Phosphide","formulation":"TB","strength":"56%","pesticide_category":"Fumigant","recommended_crops":"গুদামজাত শস্য","recommended_pests":"গুদামের পোকা","dosage":"","pack_size":"1 tube","unit":"pcs"},
+        {"id":"dae_pr_cci_emacor","product_name":"Emacor 5 SG","product_name_bn":"এমাকর ৫ এসজি","registration_number":"AP-1767","generic_name":"Emamectin Benzoate","formulation":"SG","strength":"5%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_cci_sunphanate","product_name":"Sunphanate 70 WP","product_name_bn":"সানফানেট ৭০ ডব্লিউপি","registration_number":"AP-983","generic_name":"Thiophanate-methyl","formulation":"WP","strength":"70%","pesticide_category":"Fungicide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_cpc_trading",
+      "company_name": "CPC Trading",
+      "company_name_bn": "সিপিসি ট্রেডিং",
+      "normalized_name": "cpc trading",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_cpc_topload","product_name":"Topload 95 SP","product_name_bn":"টপলোড ৯৫ এসপি","registration_number":"","generic_name":"Cartap + Acetamiprid","formulation":"SP","strength":"95%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা ও বাদামী গাছ ফড়িং","dosage":"","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_cpc_bendajeb","product_name":"Bendajeb 75 WP","product_name_bn":"বেন্ডাজেব ৭৫ ডব্লিউপি","registration_number":"","generic_name":"Carbendazim + Mancozeb","formulation":"WP","strength":"75%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো, সবজি","recommended_pests":"ধ্বসা ও পাতার দাগ","dosage":"","pack_size":"250 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_digital_crop",
+      "company_name": "Digital Crop Solution",
+      "company_name_bn": "ডিজিটাল ক্রপ সলিউশন",
+      "normalized_name": "digital crop solution",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_dcs_dibectaria","product_name":"Dibectaria 10 SP","product_name_bn":"ডাইব্যাক্টেরিয়া ১০ এসপি","registration_number":"AP-3634","generic_name":"","formulation":"SP","strength":"10%","pesticide_category":"Bactericide","recommended_crops":"","recommended_pests":"ব্যাকটেরিয়াল উইল্ট","dosage":"","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_dcs_alum","product_name":"Alum Tablet 56% TB","product_name_bn":"অ্যালাম ট্যাবলেট ৫৬% টিবি","registration_number":"AP-6025","generic_name":"Aluminium Phosphide","formulation":"TB","strength":"56%","pesticide_category":"Fumigant","recommended_crops":"গুদামজাত শস্য","recommended_pests":"গুদামের পোকা","dosage":"","pack_size":"1 tube","unit":"pcs"},
+        {"id":"dae_pr_dcs_zoomplus","product_name":"Zoom Plus 40 WG","product_name_bn":"জুম প্লাস ৪০ ডব্লিউজি","registration_number":"AP-5932","generic_name":"Emamectin Benzoate + Thiamethoxam","formulation":"WG","strength":"40%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"50 g","unit":"packet"},
+        {"id":"dae_pr_dcs_deadline","product_name":"Deadline 28 SL","product_name_bn":"ডেডলাইন ২৮ এসএল","registration_number":"AP-6779","generic_name":"Glufosinate-Ammonium","formulation":"SL","strength":"28%","pesticide_category":"Herbicide","recommended_crops":"","recommended_pests":"আগাছা","dosage":"","pack_size":"500 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_evergreen_crop",
+      "company_name": "Evergreen Crop Care Ltd.",
+      "company_name_bn": "এভারগ্রিন ক্রপ কেয়ার লিঃ",
+      "normalized_name": "evergreen crop care ltd",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_egc_everthane","product_name":"Everthane 80 WP","product_name_bn":"এভারথেন ৮০ ডব্লিউপি","registration_number":"AP-3102","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"500 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_green_care",
+      "company_name": "Green Care Bangladesh",
+      "company_name_bn": "গ্রিন কেয়ার বাংলাদেশ",
+      "normalized_name": "green care bangladesh",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_gcb_quinalgreen","product_name":"Quinal Green 25 EC","product_name_bn":"কুইনাল গ্রিন ২৫ ইসি","registration_number":"AP-1582","generic_name":"Quinalphos","formulation":"EC","strength":"25%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_gcb_nokroach","product_name":"No-Kroach","product_name_bn":"নো-ক্রোচ","registration_number":"PHP-254","generic_name":"","formulation":"","strength":"","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"তেলাপোকা ও কীটপতঙ্গ","dosage":"","pack_size":"1 pc","unit":"pcs"}
+      ]
+    },
+    {
+      "id": "dae_co_kohinoor_agro",
+      "company_name": "Kohinoor Agro Chemicals",
+      "company_name_bn": "কোহিনূর এগ্রো কেমিক্যালস",
+      "normalized_name": "kohinoor agro chemicals",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_kac_kosir","product_name":"Kosir 10 WP","product_name_bn":"কোসির ১০ ডব্লিউপি","registration_number":"","generic_name":"Pyrazosulfuron-Ethyl","formulation":"WP","strength":"10%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"আগাছা","dosage":"","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_mcdonald_crop_care",
+      "company_name": "McDonald Crop Care Limited",
+      "company_name_bn": "ম্যাকডোনাল্ড ক্রপ কেয়ার লিমিটেড",
+      "normalized_name": "mcdonald crop care limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_mcc_polysuf","product_name":"PolySuf 80 WG","product_name_bn":"পলিসাফ ৮০ ডব্লিউজি","registration_number":"AP-1401","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_mcc_porishker","product_name":"Porishker 10 WP","product_name_bn":"পরিষ্কার ১০ ডব্লিউপি","registration_number":"AP-2591","generic_name":"Pyrazosulfuron-Ethyl","formulation":"WP","strength":"10%","pesticide_category":"Herbicide","recommended_crops":"ধান","recommended_pests":"আগাছা","dosage":"","pack_size":"100 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_oroni",
+      "company_name": "Oroni International Limited",
+      "company_name_bn": "অরনি ইন্টারন্যাশনাল লিমিটেড",
+      "normalized_name": "oroni international limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_oro_oromethrin","product_name":"Oromethrin 10 EC","product_name_bn":"অরোমেথ্রিন ১০ ইসি","registration_number":"AP-3410","generic_name":"Cypermethrin","formulation":"EC","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_oro_fenpro","product_name":"Fenpro 10 EC","product_name_bn":"ফেনপ্রো ১০ ইসি","registration_number":"AP-4922","generic_name":"Fenpropathrin","formulation":"EC","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_oro_orovit","product_name":"Orovit 80 WG","product_name_bn":"অরোভিট ৮০ ডব্লিউজি","registration_number":"AP-870","generic_name":"Sulphur","formulation":"WG","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_oro_kraft","product_name":"Kraft 1.8 EC","product_name_bn":"ক্রাফট ১.৮ ইসি","registration_number":"AP-1141","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"বেগুন, মরিচ, শসা","recommended_pests":"মাকড় ও থ্রিপস","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_oro_orozole","product_name":"Orozole 5 SC","product_name_bn":"অরোজোল ৫ এসসি","registration_number":"AP-1020","generic_name":"Hexaconazole","formulation":"SC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম","recommended_pests":"খোলপোড়া ও পাউডারি মিলডিউ","dosage":"","pack_size":"100 ml","unit":"bottle"}
+      ]
+    },
+    {
+      "id": "dae_co_rahman_pesticide",
+      "company_name": "Rahman Pesticide & Chemicals Co.",
+      "company_name_bn": "রহমান পেস্টিসাইড অ্যান্ড কেমিক্যালস কোং",
+      "normalized_name": "rahman pesticide and chemicals co",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_rpc_basudin","product_name":"Basudin 10G","product_name_bn":"বাসুডিন ১০জি","registration_number":"","generic_name":"Diazinon","formulation":"GR","strength":"10%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা ও মাটির পোকা","dosage":"","pack_size":"1 kg","unit":"packet"},
+        {"id":"dae_pr_rpc_dimithrin","product_name":"Dimithrin Plus","product_name_bn":"ডাইমিথ্রিন প্লাস","registration_number":"","generic_name":"","formulation":"EC","strength":"","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_rpc_agroking","product_name":"Agroking","product_name_bn":"এগ্রোকিং","registration_number":"","generic_name":"","formulation":"","strength":"","pesticide_category":"Insecticide","recommended_crops":"","recommended_pests":"","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_rpc_boma","product_name":"Boma Mosquito Coil","product_name_bn":"বোমা মস্কুইটো কয়েল","registration_number":"","generic_name":"","formulation":"","strength":"","pesticide_category":"Public Health Pesticide","recommended_crops":"জনস্বাস্থ্য","recommended_pests":"মশা","dosage":"","pack_size":"1 box","unit":"pcs"}
+      ]
+    },
+    {
+      "id": "dae_co_reximco",
+      "company_name": "Reximco Insecticides Limited",
+      "company_name_bn": "রেক্সিমকো ইনসেক্টিসাইডস লিমিটেড",
+      "normalized_name": "reximco insecticides limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_rex_rexizole","product_name":"Rexizole 5 EC","product_name_bn":"রেক্সিজোল ৫ ইসি","registration_number":"AP-2498","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম","recommended_pests":"খোলপোড়া ও পাউডারি মিলডিউ","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_rex_reximite","product_name":"Reximite 57 EC","product_name_bn":"রেক্সিমাইট ৫৭ ইসি","registration_number":"AP-4465","generic_name":"Propargite","formulation":"EC","strength":"57%","pesticide_category":"Miticide","recommended_crops":"চা, বেগুন, মরিচ","recommended_pests":"লাল মাকড়","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_rex_rexitap","product_name":"Rexitap 50 SP","product_name_bn":"রেক্সিট্যাপ ৫০ এসপি","registration_number":"AP-652","generic_name":"Cartap","formulation":"SP","strength":"50%","pesticide_category":"Insecticide","recommended_crops":"ধান","recommended_pests":"মাজরা পোকা","dosage":"","pack_size":"100 g","unit":"packet"},
+        {"id":"dae_pr_rex_sulphur","product_name":"Reximco Sulphur 80 WP","product_name_bn":"রেক্সিমকো সালফার ৮০ ডব্লিউপি","registration_number":"AP-392","generic_name":"Sulphur","formulation":"WP","strength":"80%","pesticide_category":"Miticide","recommended_crops":"পাট, চা","recommended_pests":"মাকড় ও পাউডারি মিলডিউ","dosage":"","pack_size":"500 g","unit":"packet"}
+      ]
+    },
+    {
+      "id": "dae_co_samp",
+      "company_name": "SAMP Limited",
+      "company_name_bn": "স্যাম্প লিমিটেড",
+      "normalized_name": "samp limited",
+      "is_official": true,
+      "source": "dae",
+      "products": [
+        {"id":"dae_pr_smp_xentho","product_name":"Xentho 5 EC","product_name_bn":"জেনথো ৫ ইসি","registration_number":"AP-978","generic_name":"Hexaconazole","formulation":"EC","strength":"5%","pesticide_category":"Fungicide","recommended_crops":"ধান, আম","recommended_pests":"পাউডারি মিলডিউ, খোলপোড়া","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_smp_proven","product_name":"Proven 250 EC","product_name_bn":"প্রোভেন ২৫০ ইসি","registration_number":"AP-714","generic_name":"Propiconazole","formulation":"EC","strength":"250 g/L","pesticide_category":"Fungicide","recommended_crops":"ধান, কলা","recommended_pests":"খোলপোড়া, সিগাটোকা","dosage":"","pack_size":"100 ml","unit":"bottle"},
+        {"id":"dae_pr_smp_manner","product_name":"Manner M-45","product_name_bn":"ম্যানার এম-৪৫","registration_number":"AP-786","generic_name":"Mancozeb","formulation":"WP","strength":"80%","pesticide_category":"Fungicide","recommended_crops":"আলু, টমেটো","recommended_pests":"নাবি ধ্বসা","dosage":"","pack_size":"500 g","unit":"packet"},
+        {"id":"dae_pr_smp_alba","product_name":"Alba 1.8 EC","product_name_bn":"আলবা ১.৮ ইসি","registration_number":"AP-1467","generic_name":"Abamectin","formulation":"EC","strength":"1.8%","pesticide_category":"Miticide","recommended_crops":"ধান, শাকসবজি","recommended_pests":"বাদামী গাছ ফড়িং, হিসপা, মাকড়","dosage":"","pack_size":"100 ml","unit":"bottle"}
+      ]
+    }
+  ]
+}
